@@ -1,0 +1,206 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding-top: 72px;
+}
+
+body.home-no-scroll {
+    height: 100vh;
+    overflow: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    background-color: #111827;
+    padding: 10px 20px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.github-btn {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.06);
+    background: transparent;
+    transition: background-color 150ms ease;
+}
+
+.github-btn svg { width: 20px; height: 20px; display: block; }
+
+.github-btn:hover {
+    background-color: rgba(255,255,255,0.04);
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: background-color 160ms ease;
+}
+
+nav a:hover {
+    background-color: rgba(255,255,255,0.06);
+}
+
+nav a:focus {
+    outline: 2px solid rgba(0,105,255,0.6);
+    outline-offset: 2px;
+}
+
+.hero {
+    min-height: calc(100vh - 72px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 10px;
+}
+
+.hero p {
+    font-size: 22px;
+    color: #555;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#projects .project {
+    display: none;
+}
+
+.project-card {
+    max-width: 980px;
+    margin: 18px auto;
+    padding: 18px;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+    border: 1px solid rgba(15,23,42,0.06);
+    transition: box-shadow 160ms ease, border-color 160ms ease;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.project-thumb {
+    width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.project-content h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+}
+
+.project-content p {
+    margin: 0;
+    color: #334155;
+}
+
+.project-card:hover {
+    border-color: rgba(15,23,42,0.10);
+    box-shadow: 0 10px 30px rgba(16,24,40,0.08);
+}
+
+@media (max-width: 720px) {
+    .project-card { flex-direction: column; align-items: stretch; }
+    .project-thumb { width: 100%; height: 200px; }
+}
+
+
+#contact form {
+    max-width: 520px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+}
+
+#contact input, #contact textarea {
+    width: 100%;
+    max-width: 520px;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#contact button {
+    background: #0069ff;
+    color: #fff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 15px;
+    width: 220px;
+    align-self: center;
+}
+
+#contact button:hover {
+    filter: brightness(1.03);
+}
+
+#contact-status {
+    color: #065f46;
+    font-weight: 600;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 18px auto;
+    border: 4px solid rgba(0,0,0,0.06);
+    box-shadow: 0 6px 18px rgba(16,24,40,0.08);
+}
+
+#projects {
+    background: #ffffff;
+}
+
+#about {
+    background: #e8f5f9;
+}
+
+#contact {
+    background: #ffffff;
+}
