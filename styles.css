@@ -103,13 +103,15 @@ section {
     margin: 18px auto;
     padding: 18px;
     border-radius: 10px;
-    background: #ffffff;
-    box-shadow: 0 6px 20px rgba(16,24,40,0.06);
-    border: 1px solid rgba(15,23,42,0.06);
-    transition: box-shadow 160ms ease, border-color 160ms ease;
+    background: #f6f7f9;
+    box-shadow: 0 10px 28px rgba(16,24,40,0.10);
+    border: 1px solid rgba(15,23,42,0.12);
+    transition: box-shadow 180ms ease, border-color 180ms ease;
     display: flex;
     gap: 20px;
     align-items: center;
+    position: relative;
+    cursor: pointer;
 }
 
 .project-thumb {
@@ -131,9 +133,10 @@ section {
 }
 
 .project-card:hover {
-    border-color: rgba(15,23,42,0.10);
-    box-shadow: 0 10px 30px rgba(16,24,40,0.08);
+    border-color: rgb(0, 0, 0);
+    box-shadow: 0 20px 55px rgba(16,24,40,0.16);
 }
+
 
 @media (max-width: 720px) {
     .project-card { flex-direction: column; align-items: stretch; }
@@ -199,6 +202,27 @@ section {
 
 #about {
     background: #e8f5f9;
+}
+
+.skills-list {
+    max-width: 720px;
+    margin: 16px auto 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    background: #ffffff;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(15,23,42,0.06);
+    text-align: center;
+    font-weight: 600;
+    color: #0f172a;
+    box-shadow: 0 6px 16px rgba(16,24,40,0.04);
 }
 
 #contact {
