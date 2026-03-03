@@ -13,18 +13,33 @@ typeWriter();
 
 const form = document.getElementById('contact-form');
 if (form) {
+    (function() {
+        emailjs.init("ZFhCYJXQ4SrHBKOmB");
+    })();
+
     form.addEventListener('submit', function(e){
         e.preventDefault();
         const status = document.getElementById('contact-status');
         const name = document.getElementById('name').value.trim();
         const email = document.getElementById('email').value.trim();
         const message = document.getElementById('message').value.trim();
+        
         if (!name || !email || !message) {
             status.textContent = 'Please fill out all fields.';
             return;
         }
-        status.textContent = 'Message sent (demo). Thank you!';
-        form.reset();
+
+        emailjs.send('service_rci3umk', 'template_8bcolm8', {
+            from_name: name,
+            from_email: email,
+            message: message
+        }).then(function(response) {
+            status.textContent = 'Message sent successfully! Thank you!';
+            form.reset();
+        }, function(error) {
+            status.textContent = 'Failed to send message. Please try again.';
+            console.error('EmailJS error:', error);
+        });
     });
 }
 
