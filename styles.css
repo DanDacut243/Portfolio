@@ -69,14 +69,26 @@ nav a:focus {
     outline-offset: 2px;
 }
 
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
 .hero {
     min-height: calc(100vh - 72px);
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     background: white;
     text-align: center;
+    gap: 20px;
+    padding-top: 60px;
+    animation: fadeIn 1s ease-in;
 }
 
 .hero h1 {
